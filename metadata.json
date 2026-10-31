@@ -1,0 +1,8 @@
+{
+  "name": "CBT MTs Sirajul Huda Marindi",
+  "description": "Aplikasi Ujian Semester Online Berbasis Web \u0026 Google Apps Script untuk MTs Sirajul Huda Marindi dengan proteksi anti-kecurangan, timer server, dan rekap otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
