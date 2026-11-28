@@ -278,6 +278,7 @@ function cbtSharedBackendPlugin(): Plugin {
 
 export default defineConfig(() => {
   return {
+    base: '/cbt-sihu/',
     plugins: [react(), tailwindcss(), cbtSharedBackendPlugin()],
     resolve: {
       alias: {
